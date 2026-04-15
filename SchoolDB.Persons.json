@@ -1,0 +1,771 @@
+[{
+  "_id": "6b525fc7-1181-4499-876c-99ed64227871",
+  "_t": "Teacher",
+  "Name": "Nam Lam",
+  "Telephone": "0911111111",
+  "Email": "namlam@gmail.com",
+  "Role": "Teacher",
+  "Salary": {
+    "$numberDecimal": "3000"
+  },
+  "Subjects": [
+    "App",
+    " Mobile"
+  ]
+},
+{
+  "_id": "e534f431-878d-4bbd-802c-50a49d3370f6",
+  "_t": "Student",
+  "Name": "Vinh Le",
+  "Telephone": "0922222222",
+  "Email": "vinhle@gmail.com",
+  "Role": "Student",
+  "Subjects": [
+    "App",
+    " Mobile",
+    " AI"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345670",
+  "_t": "Student",
+  "Name": "Khoa Nguyen",
+  "Telephone": "0902223331",
+  "Email": "khoa.nguyen@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Mathematics",
+    "Physics",
+    "Chemistry"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345671",
+  "_t": "Student",
+  "Name": "Anh Tran",
+  "Telephone": "0902223332",
+  "Email": "anh.tran@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Literature",
+    "English",
+    "History"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345672",
+  "_t": "Student",
+  "Name": "Duc Le",
+  "Telephone": "0902223333",
+  "Email": "duc.le@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Mathematics",
+    "IT",
+    "Physics"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345673",
+  "_t": "Student",
+  "Name": "Chi Pham",
+  "Telephone": "0902223334",
+  "Email": "chi.pham@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Biology",
+    "Chemistry",
+    "English"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345674",
+  "_t": "Student",
+  "Name": "Long Vu",
+  "Telephone": "0902223335",
+  "Email": "long.vu@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Geography",
+    "History",
+    "Literature"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345675",
+  "_t": "Student",
+  "Name": "Yen Hoang",
+  "Telephone": "0902223336",
+  "Email": "yen.hoang@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Art",
+    "Music",
+    "English"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345676",
+  "_t": "Student",
+  "Name": "Quan Dang",
+  "Telephone": "0902223337",
+  "Email": "quan.dang@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "PE",
+    "Mathematics",
+    "Physics"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345677",
+  "_t": "Student",
+  "Name": "Vy Bui",
+  "Telephone": "0902223338",
+  "Email": "vy.bui@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Literature",
+    "History",
+    "Geography"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345678",
+  "_t": "Student",
+  "Name": "Hai Do",
+  "Telephone": "0902223339",
+  "Email": "hai.do@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Chemistry",
+    "Biology",
+    "Mathematics"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345679",
+  "_t": "Student",
+  "Name": "Ngoc Vo",
+  "Telephone": "0902223340",
+  "Email": "ngoc.vo@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "English",
+    "IT",
+    "Art"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef1234567a",
+  "_t": "Student",
+  "Name": "Tien Truong",
+  "Telephone": "0902223341",
+  "Email": "tien.truong@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Physics",
+    "Mathematics",
+    "IT"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef1234567b",
+  "_t": "Student",
+  "Name": "My Ngo",
+  "Telephone": "0902223342",
+  "Email": "my.ngo@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Biology",
+    "Literature",
+    "History"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef1234567c",
+  "_t": "Student",
+  "Name": "Hieu Duong",
+  "Telephone": "0902223343",
+  "Email": "hieu.duong@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Chemistry",
+    "Physics",
+    "English"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef1234567d",
+  "_t": "Student",
+  "Name": "Quyen Ly",
+  "Telephone": "0902223344",
+  "Email": "quyen.ly@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Geography",
+    "History",
+    "PE"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef1234567e",
+  "_t": "Student",
+  "Name": "Thanh Dinh",
+  "Telephone": "0902223345",
+  "Email": "thanh.dinh@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Mathematics",
+    "English",
+    "Literature"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef1234567f",
+  "_t": "Student",
+  "Name": "Nhat Lam",
+  "Telephone": "0902223346",
+  "Email": "nhat.lam@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Physics",
+    "IT",
+    "English"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345680",
+  "_t": "Student",
+  "Name": "Diep Chau",
+  "Telephone": "0902223347",
+  "Email": "diep.chau@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Chemistry",
+    "Biology",
+    "Art"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345681",
+  "_t": "Student",
+  "Name": "Sang Phan",
+  "Telephone": "0902223348",
+  "Email": "sang.phan@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Mathematics",
+    "Literature",
+    "History"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345682",
+  "_t": "Student",
+  "Name": "Bich Ho",
+  "Telephone": "0902223349",
+  "Email": "bich.ho@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Geography",
+    "English",
+    "Music"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345683",
+  "_t": "Student",
+  "Name": "Tung Vuong",
+  "Telephone": "0902223350",
+  "Email": "tung.vuong@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "IT",
+    "PE",
+    "Physics"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345684",
+  "_t": "Student",
+  "Name": "Kim Mai",
+  "Telephone": "0902223351",
+  "Email": "kim.mai@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Literature",
+    "Chemistry",
+    "Mathematics"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345685",
+  "_t": "Student",
+  "Name": "Vu Dao",
+  "Telephone": "0902223352",
+  "Email": "vu.dao@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "English",
+    "History",
+    "Biology"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345686",
+  "_t": "Student",
+  "Name": "Oanh Quach",
+  "Telephone": "0902223353",
+  "Email": "oanh.quach@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Mathematics",
+    "Geography",
+    "Physics"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345687",
+  "_t": "Student",
+  "Name": "Cuong Thai",
+  "Telephone": "0902223354",
+  "Email": "cuong.thai@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "IT",
+    "Chemistry",
+    "PE"
+  ]
+},
+{
+  "_id": "f5e4d3c2-1234-5678-90ab-cdef12345688",
+  "_t": "Student",
+  "Name": "Dung Luu",
+  "Telephone": "0902223355",
+  "Email": "dung.luu@student.com",
+  "Role": "Student",
+  "Subjects": [
+    "Literature",
+    "English",
+    "Art"
+  ]
+},
+{
+  "_id": "a1b2c3d4-1234-5678-90ab-cdef12345670",
+  "_t": "Teacher",
+  "Name": "Minh Tran",
+  "Telephone": "0981112221",
+  "Email": "minh.tran@gmail.com",
+  "Role": "Teacher",
+  "Salary": 3200,
+  "Subjects": [
+    "Mathematics",
+    "Physics"
+  ]
+},
+{
+  "_id": "a1b2c3d4-1234-5678-90ab-cdef12345671",
+  "_t": "Teacher",
+  "Name": "Lan Nguyen",
+  "Telephone": "0981112222",
+  "Email": "lan.nguyen@gmail.com",
+  "Role": "Teacher",
+  "Salary": 3100,
+  "Subjects": [
+    "Literature",
+    "History"
+  ]
+},
+{
+  "_id": "a1b2c3d4-1234-5678-90ab-cdef12345672",
+  "_t": "Teacher",
+  "Name": "Hoang Vu",
+  "Telephone": "0981112223",
+  "Email": "hoang.vu@gmail.com",
+  "Role": "Teacher",
+  "Salary": 3500,
+  "Subjects": [
+    "Chemistry",
+    "Biology"
+  ]
+},
+{
+  "_id": "a1b2c3d4-1234-5678-90ab-cdef12345673",
+  "_t": "Teacher",
+  "Name": "Mai Le",
+  "Telephone": "0981112224",
+  "Email": "mai.le@gmail.com",
+  "Role": "Teacher",
+  "Salary": 3000,
+  "Subjects": [
+    "English",
+    "Geography"
+  ]
+},
+{
+  "_id": "a1b2c3d4-1234-5678-90ab-cdef12345674",
+  "_t": "Teacher",
+  "Name": "Tuan Pham",
+  "Telephone": "0981112225",
+  "Email": "tuan.pham@gmail.com",
+  "Role": "Teacher",
+  "Salary": 4200,
+  "Subjects": [
+    "IT",
+    "Mathematics"
+  ]
+},
+{
+  "_id": "a1b2c3d4-1234-5678-90ab-cdef12345675",
+  "_t": "Teacher",
+  "Name": "Huong Dang",
+  "Telephone": "0981112226",
+  "Email": "huong.dang@gmail.com",
+  "Role": "Teacher",
+  "Salary": 2800,
+  "Subjects": [
+    "Art",
+    "Music"
+  ]
+},
+{
+  "_id": "a1b2c3d4-1234-5678-90ab-cdef12345676",
+  "_t": "Teacher",
+  "Name": "Bao Bui",
+  "Telephone": "0981112227",
+  "Email": "bao.bui@gmail.com",
+  "Role": "Teacher",
+  "Salary": 3800,
+  "Subjects": [
+    "Physics",
+    "IT"
+  ]
+},
+{
+  "_id": "a1b2c3d4-1234-5678-90ab-cdef12345677",
+  "_t": "Teacher",
+  "Name": "Nhung Do",
+  "Telephone": "0981112228",
+  "Email": "nhung.do@gmail.com",
+  "Role": "Teacher",
+  "Salary": 3150,
+  "Subjects": [
+    "Literature",
+    "English"
+  ]
+},
+{
+  "_id": "a1b2c3d4-1234-5678-90ab-cdef12345678",
+  "_t": "Teacher",
+  "Name": "Kien Hoang",
+  "Telephone": "0981112229",
+  "Email": "kien.hoang@gmail.com",
+  "Role": "Teacher",
+  "Salary": 2900,
+  "Subjects": [
+    "PE",
+    "Biology"
+  ]
+},
+{
+  "_id": "a1b2c3d4-1234-5678-90ab-cdef12345679",
+  "_t": "Teacher",
+  "Name": "Linh Vo",
+  "Telephone": "0981112230",
+  "Email": "linh.vo@gmail.com",
+  "Role": "Teacher",
+  "Salary": 3050,
+  "Subjects": [
+    "History",
+    "Geography"
+  ]
+},
+{
+  "_id": "a1b2c3d4-1234-5678-90ab-cdef1234567a",
+  "_t": "Teacher",
+  "Name": "Dat Truong",
+  "Telephone": "0981112231",
+  "Email": "dat.truong@gmail.com",
+  "Role": "Teacher",
+  "Salary": 4000,
+  "Subjects": [
+    "Chemistry",
+    "Mathematics"
+  ]
+},
+{
+  "_id": "a1b2c3d4-1234-5678-90ab-cdef1234567b",
+  "_t": "Teacher",
+  "Name": "Thao Ngo",
+  "Telephone": "0981112232",
+  "Email": "thao.ngo@gmail.com",
+  "Role": "Teacher",
+  "Salary": 3250,
+  "Subjects": [
+    "English",
+    "Art"
+  ]
+},
+{
+  "_id": "a1b2c3d4-1234-5678-90ab-cdef1234567c",
+  "_t": "Teacher",
+  "Name": "Son Duong",
+  "Telephone": "0981112233",
+  "Email": "son.duong@gmail.com",
+  "Role": "Teacher",
+  "Salary": 4500,
+  "Subjects": [
+    "Physics",
+    "Chemistry"
+  ]
+},
+{
+  "_id": "a1b2c3d4-1234-5678-90ab-cdef1234567d",
+  "_t": "Teacher",
+  "Name": "Trang Ly",
+  "Telephone": "0981112234",
+  "Email": "trang.ly@gmail.com",
+  "Role": "Teacher",
+  "Salary": 2950,
+  "Subjects": [
+    "Biology",
+    "Geography"
+  ]
+},
+{
+  "_id": "a1b2c3d4-1234-5678-90ab-cdef1234567e",
+  "_t": "Teacher",
+  "Name": "Phong Dinh",
+  "Telephone": "0981112235",
+  "Email": "phong.dinh@gmail.com",
+  "Role": "Teacher",
+  "Salary": 3100,
+  "Subjects": [
+    "PE",
+    "IT"
+  ]
+},
+{
+  "_id": "c9d8e7f6-1234-5678-90ab-cdef12345670",
+  "_t": "Administration",
+  "Name": "An Nguyen",
+  "Telephone": "0913334441",
+  "Email": "an.nguyen@admin.com",
+  "Role": "Administration",
+  "Salary": 4800,
+  "IsFullTime": true,
+  "WorkingHours": 40
+},
+{
+  "_id": "c9d8e7f6-1234-5678-90ab-cdef12345671",
+  "_t": "Administration",
+  "Name": "Binh Tran",
+  "Telephone": "0913334442",
+  "Email": "binh.tran@admin.com",
+  "Role": "Administration",
+  "Salary": 4200,
+  "IsFullTime": true,
+  "WorkingHours": 40
+},
+{
+  "_id": "c9d8e7f6-1234-5678-90ab-cdef12345672",
+  "_t": "Administration",
+  "Name": "Cam Le",
+  "Telephone": "0913334443",
+  "Email": "cam.le@admin.com",
+  "Role": "Administration",
+  "Salary": 2100,
+  "IsFullTime": false,
+  "WorkingHours": 20
+},
+{
+  "_id": "c9d8e7f6-1234-5678-90ab-cdef12345673",
+  "_t": "Administration",
+  "Name": "Duy Pham",
+  "Telephone": "0913334444",
+  "Email": "duy.pham@admin.com",
+  "Role": "Administration",
+  "Salary": 5000,
+  "IsFullTime": true,
+  "WorkingHours": 45
+},
+{
+  "_id": "c9d8e7f6-1234-5678-90ab-cdef12345674",
+  "_t": "Administration",
+  "Name": "Giang Vu",
+  "Telephone": "0913334445",
+  "Email": "giang.vu@admin.com",
+  "Role": "Administration",
+  "Salary": 2500,
+  "IsFullTime": false,
+  "WorkingHours": 25
+},
+{
+  "_id": "c9d8e7f6-1234-5678-90ab-cdef12345675",
+  "_t": "Administration",
+  "Name": "Hao Hoang",
+  "Telephone": "0913334446",
+  "Email": "hao.hoang@admin.com",
+  "Role": "Administration",
+  "Salary": 4500,
+  "IsFullTime": true,
+  "WorkingHours": 40
+},
+{
+  "_id": "c9d8e7f6-1234-5678-90ab-cdef12345676",
+  "_t": "Administration",
+  "Name": "Khanh Dang",
+  "Telephone": "0913334447",
+  "Email": "khanh.dang@admin.com",
+  "Role": "Administration",
+  "Salary": 1800,
+  "IsFullTime": false,
+  "WorkingHours": 18
+},
+{
+  "_id": "c9d8e7f6-1234-5678-90ab-cdef12345677",
+  "_t": "Administration",
+  "Name": "Lam Bui",
+  "Telephone": "0913334448",
+  "Email": "lam.bui@admin.com",
+  "Role": "Administration",
+  "Salary": 4700,
+  "IsFullTime": true,
+  "WorkingHours": 40
+},
+{
+  "_id": "c9d8e7f6-1234-5678-90ab-cdef12345678",
+  "_t": "Administration",
+  "Name": "Ngan Do",
+  "Telephone": "0913334449",
+  "Email": "ngan.do@admin.com",
+  "Role": "Administration",
+  "Salary": 2300,
+  "IsFullTime": false,
+  "WorkingHours": 22
+},
+{
+  "_id": "c9d8e7f6-1234-5678-90ab-cdef12345679",
+  "_t": "Administration",
+  "Name": "Phu Vo",
+  "Telephone": "0913334450",
+  "Email": "phu.vo@admin.com",
+  "Role": "Administration",
+  "Salary": 5200,
+  "IsFullTime": true,
+  "WorkingHours": 50
+},
+{
+  "_id": "c9d8e7f6-1234-5678-90ab-cdef1234567a",
+  "_t": "Administration",
+  "Name": "Quang Ly",
+  "Telephone": "0913334451",
+  "Email": "quang.ly@admin.com",
+  "Role": "Administration",
+  "Salary": 4100,
+  "IsFullTime": true,
+  "WorkingHours": 40
+},
+{
+  "_id": "c9d8e7f6-1234-5678-90ab-cdef1234567b",
+  "_t": "Administration",
+  "Name": "Xuan Chau",
+  "Telephone": "0913334452",
+  "Email": "xuan.chau@admin.com",
+  "Role": "Administration",
+  "Salary": 2000,
+  "IsFullTime": false,
+  "WorkingHours": 20
+},
+{
+  "_id": "c9d8e7f6-1234-5678-90ab-cdef1234567c",
+  "_t": "Administration",
+  "Name": "Tai Dao",
+  "Telephone": "0913334453",
+  "Email": "tai.dao@admin.com",
+  "Role": "Administration",
+  "Salary": 4600,
+  "IsFullTime": true,
+  "WorkingHours": 42
+},
+{
+  "_id": "c9d8e7f6-1234-5678-90ab-cdef1234567d",
+  "_t": "Administration",
+  "Name": "Vinh Luu",
+  "Telephone": "0913334454",
+  "Email": "vinh.luu@admin.com",
+  "Role": "Administration",
+  "Salary": 4300,
+  "IsFullTime": true,
+  "WorkingHours": 40
+},
+{
+  "_id": "c9d8e7f6-1234-5678-90ab-cdef1234567e",
+  "_t": "Administration",
+  "Name": "My Quach",
+  "Telephone": "0913334455",
+  "Email": "my.quach@admin.com",
+  "Role": "Administration",
+  "Salary": 2400,
+  "IsFullTime": false,
+  "WorkingHours": 24
+},
+{
+  "_id": "d76f0263-b793-498b-9ce3-55d84f904882",
+  "_t": "Teacher",
+  "Name": "Le Vinh",
+  "Telephone": "0812345678",
+  "Email": "levinh123@gmail.com",
+  "Role": "Teacher",
+  "Salary": {
+    "$numberDecimal": "2000"
+  },
+  "Subjects": [
+    "Python",
+    " C#"
+  ]
+},
+{
+  "_id": "2db841a0-139c-4ea8-9a37-63e72317e379",
+  "_t": "Teacher",
+  "Name": "Nam Lan",
+  "Telephone": "0911111133",
+  "Email": "namlam33@gmail.com",
+  "Role": "Teacher",
+  "Salary": {
+    "$numberDecimal": "3000"
+  },
+  "Subjects": [
+    "App",
+    " Mobile"
+  ]
+},
+{
+  "_id": "b79ed0b8-4121-40b1-8a11-3d7ee9bfae63",
+  "_t": "Teacher",
+  "Name": "Nam Lam",
+  "Telephone": "0911311111",
+  "Email": "namlam4x@gmail.com",
+  "Role": "Teacher",
+  "Salary": {
+    "$numberDecimal": "3000"
+  },
+  "Subjects": [
+    "App",
+    " Mobile"
+  ]
+},
+{
+  "_id": "71d6b78a-4fa2-485a-a065-4ce964702ada",
+  "_t": "Student",
+  "Name": "Phuc vinh",
+  "Telephone": "0319319313",
+  "Email": "pv@gmail.com",
+  "Role": "Student",
+  "Subjects": [
+    "A",
+    " B",
+    " C"
+  ]
+}]
